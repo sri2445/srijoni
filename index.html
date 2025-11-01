@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wizarding Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="wand-cursor">
+    <!-- Header with floating candles -->
+    <header class="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
+        <!-- Floating candles -->
+        <div class="absolute top-0 left-0 w-full h-full pointer-events-none">
+            <div class="candle-light floating absolute" style="top: 10%; left: 20%; width: 4px; height: 40px; background-color: #f8f0cc;"></div>
+            <div class="candle-light floating absolute" style="top: 15%; left: 40%; width: 4px; height: 30px; background-color: #f8f0cc; animation-delay: 0.5s;"></div>
+            <div class="candle-light floating absolute" style="top: 8%; left: 60%; width: 4px; height: 35px; background-color: #f8f0cc; animation-delay: 1s;"></div>
+            <div class="candle-light floating absolute" style="top: 12%; left: 80%; width: 4px; height: 45px; background-color: #f8f0cc; animation-delay: 1.5s;"></div>
+            <div class="candle-light floating absolute" style="top: 20%; left: 30%; width: 4px; height: 38px; background-color: #f8f0cc; animation-delay: 0.7s;"></div>
+            <div class="candle-light floating absolute" style="top: 18%; left: 70%; width: 4px; height: 42px; background-color: #f8f0cc; animation-delay: 1.2s;"></div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="fixed top-0 w-full z-50 bg-opacity-80 bg-[#0c1120] backdrop-blur-md">
+            <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 4L8 9L5 8L3 11L8 14L5 16L7 19L12 17L13 21L16 20L17 15L21 13L19 4Z" stroke="#d3a625" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="hp-font text-2xl text-[#d3a625]">Portfolio</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link cinzel text-[#e0e0e0] hover:text-[#d3a625]">About</a>
+                    <a href="#projects" class="nav-link cinzel text-[#e0e0e0] hover:text-[#d3a625]">Projects</a>
+                    <a href="#education" class="nav-link cinzel text-[#e0e0e0] hover:text-[#d3a625]">Education</a>
+                    <a href="#skills" class="nav-link cinzel text-[#e0e0e0] hover:text-[#d3a625]">Skills</a>
+                    <a href="#contact" class="nav-link cinzel text-[#e0e0e0] hover:text-[#d3a625]">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-[#d3a625]">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-[#0c1120] bg-opacity-95 px-6 py-4">
+                <a href="#about" class="block py-2 text-[#e0e0e0] hover:text-[#d3a625]">About</a>
+                <a href="#projects" class="block py-2 text-[#e0e0e0] hover:text-[#d3a625]">Projects</a>
+                <a href="#education" class="block py-2 text-[#e0e0e0] hover:text-[#d3a625]">Education</a>
+                <a href="#skills" class="block py-2 text-[#e0e0e0] hover:text-[#d3a625]">Skills</a>
+                <a href="#contact" class="block py-2 text-[#e0e0e0] hover:text-[#d3a625]">Contact</a>
+            </div>
+        </nav>
+        
+        <!-- Hero Section -->
+        <div class="container mx-auto px-6 text-center z-10">
+            <h1 class="hp-font text-6xl md:text-8xl mb-6 text-[#d3a625]">Magical Portfolio</h1>
+            <p class="cinzel text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Crafting enchanting digital experiences with a touch of wizardry</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 bg-[#740001] text-[#d3a625] rounded-md hover:bg-[#5e0001] transition-all cinzel">View My Work</a>
+                <a href="#contact" class="px-8 py-3 border-2 border-[#d3a625] text-[#d3a625] rounded-md hover:bg-[#d3a625] hover:text-[#0c1120] transition-all cinzel">Contact Me</a>
+            </div>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="absolute bottom-10 w-full flex justify-center">
+          <svg class="w-8 h-8 animate-bounce text-[#d3a625]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="container mx-auto px-6">
+            <h2 class="hp-font text-4xl md:text-5xl mb-12 text-center text-[#d3a625]">About Me 📊</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 mx-auto rounded-full overflow-hidden border-4 border-[#d3a625]">
+                            <img src="image2.jpeg">
+                        </div>
+                        <!-- Decorative elements -->
+                        <div class="absolute -top-4 -right-4 w-12 h-12 text-[#d3a625]">
+                           <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 4L8 9L5 8L3 11L8 14L5 16L7 19L12 17L13 21L16 20L17 15L21 13L19 4Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 parchment p-8 rounded-lg shadow-lg">
+                    <h3 class="cinzel text-2xl mb-4 text-[#3a2921]">Greetings, Fellow Wizards!</h3>
+                    <p class="mb-4">I am a driven recent graduate from MCKV Institute of Engineering in the Field of Computer Science Engineering specialized in Data Science, focused on delivering measurable 
+                    impact by bridging the gap between raw data and strategic business decisions.</p>
+                    <p class="mb-4">My data expertise covers the whole pipeline, using SQL for querying and Python libraries like NumPy, Pandas, and Scikit-learn for processing and modeling.</p>
+                    <p class="mb-6">I possess practical experience in developing, training, and validating predictive models using 
+                    Machine Learning.</p>
+                    <p class="mb-4">Crucially, I excel at the final step of insight delivery, utilizing Power BI
+                    to transform complex analytical results into clear, interactive dashboards that drive stakeholder understanding and
+                    action. I am actively seeking a challenging role to apply this end-to-end analytical skillset within an
+                    innovative environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-[#0a0e1a]">
+        <div class="container mx-auto px-6">
+            <h2 class="hp-font text-4xl md:text-5xl mb-12 text-center text-[#d3a625]">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-[#111827] rounded-lg overflow-hidden shadow-lg border border-[#2e3646]">
+                    <div class="h-48 bg-[#1a472a] flex items-center justify-center">
+                       <img src="image3.png" class="w-full h-full object-cover" alt="Blinkit Sales Dashboard Preview">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="cinzel text-xl mb-2 text-[#d3a625]">Kidney Disease Prediction Using ML Techniques</h3>
+                        <p class="text-gray-300 mb-4">Developed an ML solution to accurately predict Chronic Kidney Disease (CKD) risk from patient metrics.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">Flask</span>
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">ML</span>
+                        </div>
+                        <a href="https://github.com/sri2445/Kidney-Disease-Prediction-Using-ML-Techniques.git" class="inline-block px-4 py-2 bg-[#1a472a] text-[#aaaaaa] rounded hover:bg-[#0f2b19] transition-all">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-[#111827] rounded-lg overflow-hidden shadow-lg border border-[#2e3646]">
+                   <div class="h-48 relative overflow-hidden">
+                        <img src="download.jpg" class="w-full h-full object-cover" alt="Blinkit Sales Dashboard Preview">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="cinzel text-xl mb-2 text-[#d3a625]">Blinkit's Sales Dashboard</h3>
+                        <p class="text-gray-300 mb-4">A dashboard with real-time analytics and reporting.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#740001] text-[#d3a625] text-xs rounded">Power BI</span>
+                        </div>
+                        <a href="https://github.com/sri2445/Retail-Sales-Dashboard-Insights.git" class="inline-block px-4 py-2 bg-[#740001] text-[#d3a625] rounded hover:bg-[#5e0001] transition-all">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-[#111827] rounded-lg overflow-hidden shadow-lg border border-[#2e3646]">
+                    <div class="h-48 relative overflow-hidden">
+                        <img src="image.png" class="w-full h-full object-cover" alt="Blinkit Sales Dashboard Preview">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="cinzel text-xl mb-2 text-[#d3a625]">Hackathon Project</h3>
+                        <p class="text-gray-300 mb-4">Secured 2nd Place in the Infosys Springboard Hackathon for developing a precise PCOS Prediction Model.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">ML</span>
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">Flask</span>
+                        </div>
+                        <a href="https://github.com/sri2445/PCOS-PREDICTION.git" class="inline-block px-4 py-2 bg-[#1a472a] text-[#aaaaaa] rounded hover:bg-[#0f2b19] transition-all">View Project</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card bg-[#111827] rounded-lg overflow-hidden shadow-lg border border-[#2e3646]">
+                    <div class="h-48 relative overflow-hidden">
+                        <img src="download (1).jpg" class="w-full h-full object-cover" alt="Blinkit Sales Dashboard Preview">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="cinzel text-xl mb-2 text-[#d3a625]">TO DO List</h3>
+                        <p class="text-gray-300 mb-4">An interactive web application that allows users to add, manage, and track tasks using foundational web technologies.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">HTML</span>
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">CSS</span>
+                            <span class="px-2 py-1 bg-[#1a472a] text-[#aaaaaa] text-xs rounded">JS</span>
+                        </div>
+                        <a href="https://github.com/sri2445/to-do-list.git" class="inline-block px-4 py-2 bg-[#1a472a] text-[#aaaaaa] rounded hover:bg-[#0f2b19] transition-all">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Education Section--->
+    <section id="education" class="py-20 relative"></section>
+        <div class="container mx-auto px-6"></div>
+        <h2 class="hp-font text-4xl md:text-5xl mb-12 text-center text-[#d3a625]">Education</h2>
+        <div class="card-container">
+            <div class="card" id="card10th">
+                <h3>10th</h3>
+                <div class="card-content">
+                    <p><strong>School:</strong> Salkia K.B.R Girls' High School</p>
+                    <p><strong>Year:</strong> 2019</p>
+                    <p><strong>Percentage:</strong> 81.50%</p>
+                </div>
+            </div>
+            <div class="card" id="card12th">
+                <h3>12th</h3>
+                <div class="card-content">
+                    <p><strong>College:</strong>Salkia K.B.R Girls' High School</p>
+                    <p><strong>Year:</strong> 2021</p>
+                    <p><strong>Percentage:</strong> 82.80%</p>
+                </div>
+            </div>
+
+            <div class="card" id="cardGraduation">
+                <h3>Graduation</h3>
+                <div class="card-content">
+                    <p><strong>Institute Name:</strong> MCKV Institute of Engineering</p>
+                    <p><strong>Year:</strong> 2021-2025</p>
+                    <p><strong>Percentage:</strong> 8.67 CGPA</p>
+                </div>
+            </div>
+        </div>
+
+    <!-- Skills Section -->
+   <section id="skills" class="py-20 relative">
+    <div class="container mx-auto px-6">
+        <h2 class="hp-font text-4xl md:text-5xl mb-12 text-center text-[#d3a625]">Skills</h2>
+        
+        <div class="flex justify-center mb-12">
+            <div class="w-full max-w-xl"> 
+                <div class="parchment p-8 rounded-lg shadow-lg">
+                    <h3 class="cinzel text-2xl mb-4 text-[#740001] flex items-center justify-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        Technical Skill
+                    </h3>
+                    <div class="space-y-4">
+                       <ul class="skills-list">
+                            <li>
+                                <span class="font-bold ">Programming Languages:</span> Python, Java
+                            </li>
+                            <li>
+                                <span class="font-bold ">Web Technologies:</span> HTML, CSS, JavaScript
+                            </li>
+                            <li>
+                                <span class="font-bold">Databases:</span> MySQL
+                            </li>
+                            <li>
+                                <span class="font-bold">Tools & Technologies:</span> Git, VS Code, Jupyter Notebook
+                            </li>
+                            <li>
+                                <span class="font-bold">Data Science & Visualization:</span> Pandas, NumPy, Scikit-learn (Basic), MS Excel, Power BI
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="cinzel text-2xl mb-6 text-center text-[#d3a625]">Soft Skill</h3>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Communication</div>
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Teamwork</div>
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Problem-Solving</div>
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Adaptability</div>
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Creativity</div>
+                <div class="px-4 py-2 bg-[#111827] text-[#d3a625] rounded-md border border-[#d3a625]">Time Management</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-[#0a0e1a]">
+        <div class="container mx-auto px-6">
+            <h2 class="hp-font text-4xl md:text-5xl mb-12 text-center text-[#d3a625]">Get in Touch</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="parchment p-8 rounded-lg shadow-lg">
+                    <form id="contact-form" class="space-y-6" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="8071965c-41a6-4a90-ac3b-369f1fbaa083">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium text-[#3a2921]">Your Name</label>
+                            <input type="text" name="name" class="w-full px-4 py-2 border border-[#3a2921] rounded-md bg-[#f8f5eb] focus:outline-none focus:ring-2 focus:ring-[#d3a625]" placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium text-[#3a2921]">Your Email</label>
+                            <input type="email" name="email" class="w-full px-4 py-2 border border-[#3a2921] rounded-md bg-[#f8f5eb] focus:outline-none focus:ring-2 focus:ring-[#d3a625]" placeholder="Enter your mail id" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium text-[#3a2921]">Your Message</label>
+                            <textarea name="message" rows="5" class="w-full px-4 py-2 border border-[#3a2921] rounded-md bg-[#f8f5eb] focus:outline-none focus:ring-2 focus:ring-[#d3a625]" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="px-8 py-3 bg-[#740001] text-[#d3a625] rounded-md hover:bg-[#5e0001] transition-all cinzel">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Alternative Contact Methods -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-[#111827] p-6 rounded-lg text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 text-[#d3a625]">
+                            <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="cinzel text-lg mb-2 text-[#d3a625]">Email</h3>
+                        <p class="text-gray-300">santra4002srijoni@gmail.com</p>
+                    </div>
+                    <div class="bg-[#111827] p-6 rounded-lg text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 text-[#d3a625]">
+                            <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                            </svg>
+                        </div>
+                        <h3 class="cinzel text-lg mb-2 text-[#d3a625]">Location</h3>
+                        <p class="text-gray-300">India</p>
+                    </div>
+                    <div class="bg-[#111827] p-6 rounded-lg text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 text-[#d3a625]">
+                            <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="cinzel text-lg mb-2 text-[#d3a625]">Phone</h3>
+                        <p class="text-gray-300">+91 7439231303</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>

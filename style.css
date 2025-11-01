@@ -1,0 +1,236 @@
+
+        @font-face {
+            font-family: 'Harry Potter';
+            src: url('https://cdn.jsdelivr.net/gh/vincentpeters/harry-potter-font/HARRYP__.TTF') format('truetype');
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            background-color: #0c1120;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath opacity='.5' d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h9V0h1v15h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9z'/%3E%3Cpath d='M6 5V0H5v5H0v1h5v94h1V6h94V5H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+        
+        .hp-font {
+            font-family: 'Harry Potter', 'Cinzel', serif;
+        }
+        
+        .cinzel {
+            font-family: 'Cinzel', serif;
+        }
+        
+        .parchment {
+            background-color: #f0e6d2;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d1b78f' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+            color: #3a2921;
+        }
+        
+        .house-gryffindor { background-color: #740001; color: #d3a625; }
+        .house-slytherin { background-color: #1a472a; color: #aaaaaa; }
+        .house-ravenclaw { background-color: #0e1a40; color: #946b2d; }
+        .house-hufflepuff { background-color: #ecb939; color: #372e29; }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .candle-light {
+            box-shadow: 0 0 20px 5px rgba(255, 215, 0, 0.6);
+            animation: flicker 3s infinite alternate;
+        }
+        
+        @keyframes flicker {
+            0%, 18%, 22%, 25%, 53%, 57%, 100% { box-shadow: 0 0 20px 5px rgba(255, 215, 0, 0.6); }
+            20%, 24%, 55% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0); }
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #d3a625;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .wand-cursor {
+            cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23d3a625' d='M19.7 1.2L12 8.9l-1.4-1.4L4.8 13c-.3.3-.3.7 0 1l5.2 5.2c.3.3.7.3 1 0l5.5-5.5-1.5-1.5 7.7-7.7c.3-.3.3-.7 0-1l-2-2c-.3-.3-.7-.3-1 0z'/%3E%3C/svg%3E"), auto;
+        }
+        
+        .spell-effect {
+            position: absolute;
+            pointer-events: none;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(211,166,37,1) 0%, rgba(211,166,37,0) 70%);
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+        }
+        .education-section {
+            width: 90%;
+            max-width: 800px;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card {
+            background-color: #e0f7fa;
+            border: 1px solid #b2ebf2;
+            border-radius: 8px;
+            padding: 10px;
+            width: 28%; /* Roughly 1/3 minus gap */
+            min-width: 150px;
+            text-align: center;
+            font-size: large;
+            cursor: pointer;
+            transition: all 0.4s ease-in-out;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* Hide overflow content initially */
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+            color: #aaaaaa;
+        }
+
+        .card h3 {
+            color: #00796b;
+            margin-bottom: 10px;
+            transition: transform 0.4s ease-in-out;
+            font-size: 1.4em; /* Increased font size for 10th, 12th, Graduation */
+            text-align: center;
+        }
+
+        .card-content {
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: opacity 0.4s ease-in-out, max-height 0.4s ease-in-out;
+            text-align: center;
+            font-size: medium;
+            width: 100%;
+            padding-top: 5px; /* Space between title and content */
+            font-size: 0.9em; 
+        }
+
+        .card-content p {
+            margin: 5px 0;
+            color: #555;
+        }
+
+        .card.expanded {
+            width: 50%; /* Expands significantly */
+            background-color: #c8e6c9; /* Light green for expanded */
+            border-color: #81c784;
+            transform: translateY(-10px); /* Slight lift */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .card.expanded h3 {
+            transform: translateY(-5px); /* Move title up slightly */
+        }
+
+        .card.expanded .card-content {
+            opacity: 1;
+            max-height: 100px; /* Adjust based on content size */
+            animation: fadeInFromMiddle 0.5s ease-out forwards;
+        }
+
+        @keyframes fadeInFromMiddle {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .card {
+                width: 45%; /* Two cards per row */
+            }
+            .card.expanded {
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                width: 90%; /* One card per row */
+            }
+            .card.expanded {
+                width: 95%;
+            }
+        }
+
+       /*.space-y-4{
+        width: 100%;
+        text-align: center;
+        font-size: medium;
+       } */
+
+       /* Skills List Custom Styling */
+        .skills-list {
+            /* Remove default ul styles and add back margin for structure */
+            list-style: none;
+            padding-left: 0; 
+            margin: 0; 
+            text-align: left;
+            width: 100%;
+        }
+
+        .skills-list li {
+            margin-bottom: 8px;
+            color: #424242;
+            padding-left: 20px; /* Space for custom bullet */
+            position: relative;
+        }
+
+        .skills-list li::before {
+            content: '•'; /* Custom bullet point */
+            color: #000407; /* Black bullet color */
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.2em;
+        }
